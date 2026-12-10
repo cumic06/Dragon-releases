@@ -1,6 +1,6 @@
 # Dragon — 설치본 배포 채널
 
-**이 레포에는 코드가 없습니다.** [Dragon](https://github.com/cumic06/Dragon) 앱의 **설치본(.exe · .dmg)과 자동 업데이트 파일(latest.yml)**만 올라옵니다.
+**이 레포에는 코드가 없습니다.** Dragon 앱의 **설치본(.exe · .dmg)과 자동 업데이트 파일(latest.yml)**만 올라옵니다.
 
 <p align="center">
   <a href="https://github.com/cumic06/Dragon-releases/releases/latest">
@@ -19,14 +19,14 @@
 시킬 일을 카드로 쌓아 두면 Claude · Codex · Antigravity(Gemini) CLI 가 위에서부터 하나씩 처리하고,
 카드를 누르면 그 작업의 요청과 AI 진행 로그가 열립니다.
 
-![작업 보드](https://raw.githubusercontent.com/cumic06/Dragon/master/docs/screenshots/01-board-kanban.png)
+![작업 보드](https://raw.githubusercontent.com/cumic06/Dragon-releases/master/docs/screenshots/01-board-kanban.png)
 <p align="center"><sub>작업 보드 — 왼쪽부터 <b>대기 · 진행 중 · 완료</b>. 카드마다 어떤 AI가 어느 모델로 도는지 표시됩니다</sub></p>
 
 - **새 게임을 기획부터** — 장르·모듈 결정 → 리서치 → 기획서 → 씬/UI 목업 → 웹 프로토타입 → Unity 프로젝트 생성·빌드·공유 링크
 - **이미 있는 프로젝트를 가져와서** — Unity · 웹 · 일반 코드 프로젝트에 AI를 붙여 실제 작업. 카드마다 git worktree 로 폴더를 떼어 동시 작업
 - **그 밖에** — 워크플로우(노드 자동화) · 지식 그래프 · UI 수정(캡처에 펜으로 표시) · 이미지/3D 모델 제작 · 음성 입력 · 휴대폰에서 이어 쓰기
 
-자세한 설명, 화면 캡처, 개발 환경 실행 방법은 **[코드 레포의 README](https://github.com/cumic06/Dragon#readme)** 에 있습니다.
+소스 코드는 비공개 레포에서 관리하며, 여기에는 빌드된 설치본만 올라옵니다.
 
 ---
 
